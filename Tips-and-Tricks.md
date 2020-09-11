@@ -3,6 +3,9 @@ Since we are working on a shared repository, the best way to submit your changes
 
 _**Make sure you are making the push to your personal repo**_. Once it is there, you can visit your repo on GitHub and click the Pull Request button. Just make sure you are making it from the correct branch, which would ideally be your master branch. Once the request is made, you can merge it with the group repo, or you can let someone else merge it with the rest of the group's work.
 
+If you want to learn more about common collaboration workflows, you can visit the following link:
+https://www.atlassian.com/git/tutorials/syncing
+
 ## **Pushing changes to your personal repo**
 
 Before submitting a pull request, you will need to push your changes to your own repo. In order for this to be as seemless as possible, you will need to first update your master branch with any changes made to the upstream (team) repo. To do that, run the following commands:
